@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updated": "2026-12-05",
+  "protocol": "lnsta-tunnel/1",
+  "note": "لیست رسمی سرورهای تونل InstaDown (@lnstaDownbot). اپ این فایل را از ۴ آینه می‌خواند و هر ۶ ساعت تازه می‌کند؛ سرورِ سالمِ سریع‌تر خودکار انتخاب می‌شود.",
+  "tunnels": [
+    {
+      "base": "https://lnsta-tunnel-scad.zai-ai.site",
+      "kind": "zcode-node",
+      "region": "global",
+      "note": "سرور اصلی — آداپتور Node روی همان منطق worker.js"
+    }
+  ]
+}
